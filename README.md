@@ -100,7 +100,3 @@ Git blob SHA: `57f17000cc63640e8b2ec95fe6edba9782b119ac`.
 ## Acknowledgements
 
 We thank the FAIR-Play authors for making the original audio-visual dataset available.
-
-## License
-
-The annotation license will be specified upon release. Original FAIR-Play data remain subject to their original terms.
