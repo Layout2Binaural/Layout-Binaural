@@ -93,8 +93,6 @@ for frame_id, frame in sample.items():
 ```
 
 
-Git blob SHA: `57f17000cc63640e8b2ec95fe6edba9782b119ac`.
-
 ## Acknowledgements
 
 We thank the FAIR-Play authors for making the original audio-visual dataset available.
