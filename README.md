@@ -42,7 +42,7 @@ Built upon FAIR-Play, the Layout-Binaural Audio Dataset provides manually annota
 
 ### Single-source and multi-source distribution
 
-![Single-source and multi-source distribution](assets/object-counts.svg)
+![Single-source and multi-source distribution](assets/source-distribution.svg)
 
 Single-source clips contain at most one annotated sounding object per frame; multi-source clips contain two or more annotated sounding objects in at least one frame.
 
