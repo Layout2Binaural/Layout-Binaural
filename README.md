@@ -40,11 +40,11 @@ Built upon FAIR-Play, the Layout-Binaural Audio Dataset provides manually annota
 | banjo | 3,512 |
 | tambourine | 2,136 |
 
-### Object count distribution
+### Single-source and multi-source distribution
 
-![Object count distribution](assets/object-counts.svg)
+![Single-source and multi-source distribution](assets/object-counts.svg)
 
-Clip counts grouped by maximum annotated objects: 1: 1015; 2: 739; 3: 69; 4: 48.
+Single-source clips contain at most one annotated sounding object per frame; multi-source clips contain two or more annotated sounding objects in at least one frame.
 
 ## Data Access
 
