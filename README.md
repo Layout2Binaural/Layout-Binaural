@@ -1,8 +1,14 @@
 # Layout-Binaural Audio Dataset
 
+![Dataset overview](assets/dataset-overview.svg)
+
 ## Overview
 
 Built upon FAIR-Play, the Layout-Binaural Audio Dataset provides manually annotated temporal layouts of sounding objects, including semantic categories and spatial bounding boxes, for fine-grained layout-guided binaural audio generation.
+
+![Illustrative temporal layouts](assets/temporal-layout.svg)
+
+*Illustrative example of time-varying sounding-object layouts (not an actual dataset sample).*
 
 ## Dataset Statistics
 
@@ -13,6 +19,10 @@ Built upon FAIR-Play, the Layout-Binaural Audio Dataset provides manually annota
 | Bounding boxes | 290,378 |
 | Object categories | 13 |
 | Maximum objects per clip | 4 |
+
+### Category distribution
+
+![Category distribution](assets/category-distribution.svg)
 
 | Category | Annotations |
 |---|---:|
@@ -29,6 +39,10 @@ Built upon FAIR-Play, the Layout-Binaural Audio Dataset provides manually annota
 | man | 4,420 |
 | banjo | 3,512 |
 | tambourine | 2,136 |
+
+### Object count distribution
+
+![Object count distribution](assets/object-counts.svg)
 
 Clip counts grouped by maximum annotated objects: 1: 1015; 2: 739; 3: 69; 4: 48.
 
@@ -89,7 +103,6 @@ for frame_id, frame in sample.items():
     for category, box in zip(frame["box_name"], frame["box_xyxy"]):
         print(frame_id, category, box)
 ```
-
 
 ## Acknowledgements
 
