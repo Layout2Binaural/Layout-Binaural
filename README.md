@@ -97,10 +97,6 @@ for frame_id, frame in sample.items():
 
 Git blob SHA: `57f17000cc63640e8b2ec95fe6edba9782b119ac`.
 
-## Citation
-
-Please cite our paper, *Binaural Audio Generation from Layouts Planned by Large Language Models* (AAAI 2027), and the original FAIR-Play paper, *2.5D Visual Sound* (CVPR 2019).
-
 ## Acknowledgements
 
 We thank the FAIR-Play authors for making the original audio-visual dataset available.
