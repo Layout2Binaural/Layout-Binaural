@@ -1,7 +1,5 @@
 # Layout-Binaural Audio Dataset
 
-Official dataset for **Binaural Audio Generation from Layouts Planned by Large Language Models** (AAAI 2027).
-
 ## Overview
 
 Built upon FAIR-Play, the Layout-Binaural Audio Dataset provides manually annotated temporal layouts of sounding objects, including semantic categories and spatial bounding boxes, for fine-grained layout-guided binaural audio generation.
