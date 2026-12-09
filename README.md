@@ -6,8 +6,6 @@ Built upon FAIR-Play, the Layout-Binaural Audio Dataset provides manually annota
 
 ## Dataset Statistics
 
-Statistics computed from the published annotation JSON.
-
 | Item | Count |
 |---|---:|
 | Video clips | 1,871 |
