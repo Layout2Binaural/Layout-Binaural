@@ -94,7 +94,6 @@ for frame_id, frame in sample.items():
         print(frame_id, category, box)
 ```
 
-## File Integrity
 
 Git blob SHA: `57f17000cc63640e8b2ec95fe6edba9782b119ac`.
 
